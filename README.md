@@ -16,7 +16,7 @@ break), and handed over in *your* accounts with a plain-English guide.
 <a href="https://github.com/ThomasC334/ai-lead-capture-n8n"><img src="https://raw.githubusercontent.com/ThomasC334/ai-lead-capture-n8n/main/docs/banner.png" alt="AI Lead Capture"></a>
 <b><a href="https://github.com/ThomasC334/ai-lead-capture-n8n">⚡ AI Lead Capture</a></b><br>
 Website lead → AI score → Sheet → alert → reply, in under a minute. Survives AI outages.<br>
-<sub>n8n · Claude API · 19 tests</sub>
+<sub>n8n · Claude API · 24 tests</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/ThomasC334/claude-code-starter-kit"><img src="https://raw.githubusercontent.com/ThomasC334/claude-code-starter-kit/main/docs/banner.png" alt="Claude Code Starter Kit"></a>
