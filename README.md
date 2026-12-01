@@ -1,29 +1,67 @@
-## Scout Studios: AI automations and app fixes for small businesses
+<p align="center"><img src="docs/banner.png" alt="Scout Studios: less busywork, more business" width="100%"></p>
 
-I build automations that take repetitive work off your plate, and I fix AI-built apps that won't work.
-Everything is built with Claude Code, tested end to end, and handed over in your own accounts with a
-plain-English guide.
+### 👋 Hi, I'm the builder behind Scout Studios
 
-### What I build
+I build **AI automations** that take repetitive work off small businesses' plates, and I **rescue AI-built apps**
+that got stuck at 90%. Everything is built with Claude Code, tested end to end (including what happens when things
+break), and handed over in *your* accounts with a plain-English guide.
 
-- **AI automations**: n8n, Zapier and Make workflows that connect your apps and use AI to sort, summarize and reply
-- **App rescue**: apps made with Lovable, Bolt, Base44, Cursor or Replit, fixed, finished and deployed
-- **Claude Code setup**: project rules, MCP servers and custom skills for you or your team
-- **Data scrapers**: public data to Google Sheets or CSV on a schedule
+### 🔭 See the work
 
-### See the work
+<table>
+<tr>
+<td width="33%" valign="top">
+<a href="https://github.com/ThomasC334/ai-lead-capture-n8n"><img src="https://raw.githubusercontent.com/ThomasC334/ai-lead-capture-n8n/main/docs/banner.png" alt="AI Lead Capture"></a>
+<b><a href="https://github.com/ThomasC334/ai-lead-capture-n8n">⚡ AI Lead Capture</a></b><br>
+Website lead → AI score → Sheet → alert → reply, in under a minute. Survives AI outages.<br>
+<sub>n8n · Claude API · 19 tests</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/ThomasC334/claude-code-starter-kit"><img src="https://raw.githubusercontent.com/ThomasC334/claude-code-starter-kit/main/docs/banner.png" alt="Claude Code Starter Kit"></a>
+<b><a href="https://github.com/ThomasC334/claude-code-starter-kit">🧠 Claude Code Starter Kit</a></b><br>
+Rules, safe permissions, 5 skills and a hook that blocks leaked API keys.<br>
+<sub>Claude Code · hooks · 14 tests</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/ThomasC334/sheets-scraper-template"><img src="https://raw.githubusercontent.com/ThomasC334/sheets-scraper-template/main/docs/banner.png" alt="Sheets Scraper"></a>
+<b><a href="https://github.com/ThomasC334/sheets-scraper-template">📊 Scraper → Sheets</a></b><br>
+Polite scraper that tracks prices and stock, with a what-changed dashboard.<br>
+<sub>Python · Google Sheets · 23 tests</sub>
+</td>
+</tr>
+</table>
 
-| Project | What it shows |
-|---|---|
-| [ai-lead-capture-n8n](https://github.com/ThomasC334/ai-lead-capture-n8n) | Website lead to AI score, Google Sheets, owner alert and reply, in under a minute. 14 tests. |
-| [claude-code-starter-kit](https://github.com/ThomasC334/claude-code-starter-kit) | CLAUDE.md template, safe permissions, MCP servers, 3 skills and a checker. 8 tests. |
-| [sheets-scraper-template](https://github.com/ThomasC334/sheets-scraper-template) | Polite, retrying scraper to CSV or Google Sheets. 15 tests. |
+### 🛠️ What I build
 
-### How I work
+| | Service | Typical job |
+|---|---|---|
+| ⚡ | **AI automations** | n8n / Zapier / Make: leads, emails, orders, reports, CRM updates |
+| 🩹 | **App rescue** | Lovable, Bolt, Base44, Cursor or Replit apps: fixed, finished, deployed |
+| 🤖 | **AI agents & chatbots** | Answer questions, sort requests, draft replies, Instagram DMs |
+| 🧠 | **Claude Code setup** | `CLAUDE.md`, MCP servers, custom skills and hooks for your team |
+| 📊 | **Data scrapers** | Public data into Google Sheets, CSV or a dashboard, on a schedule |
 
-1. You describe the task in your own words.
-2. I confirm the plan, price and date before any work starts.
-3. I build it, then review every change and test it, including what happens when something fails.
-4. You switch it on, in your own account, with a plain-English guide.
+### 🧭 How working with me goes
 
-**Work with me:** find Scout Studios on Upwork and Fiverr.
+```mermaid
+flowchart LR
+    A([💬 You describe it<br>in plain words]) --> B[📋 Plan, price & date<br>before work starts]
+    B --> C[🔨 Built with Claude Code<br>every change reviewed]
+    C --> D[🧪 Tested, including<br>the failure cases]
+    D --> E([🚀 Live in your account<br>+ plain-English guide])
+```
+
+<p>
+<img src="https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white" alt="n8n">
+<img src="https://img.shields.io/badge/Zapier-FF4F00?style=flat-square&logo=zapier&logoColor=white" alt="Zapier">
+<img src="https://img.shields.io/badge/Make-6D00CC?style=flat-square&logo=make&logoColor=white" alt="Make">
+<img src="https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=anthropic&logoColor=white" alt="Claude">
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript">
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript">
+<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React">
+<img src="https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white" alt="Supabase">
+<img src="https://img.shields.io/badge/Google%20Sheets-34A853?style=flat-square&logo=googlesheets&logoColor=white" alt="Google Sheets">
+</p>
+
+**💼 Work with me:** find **Scout Studios** on Upwork and Fiverr.
