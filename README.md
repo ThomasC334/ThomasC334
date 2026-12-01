@@ -6,6 +6,8 @@ I build **AI automations** that take repetitive work off small businesses' plate
 that got stuck at 90%. Everything is built with Claude Code, tested end to end (including what happens when things
 break), and handed over in *your* accounts with a plain-English guide.
 
+### 🌐 [thomasc334.github.io](https://thomasc334.github.io): try a live demo in your browser
+
 ### 🔭 See the work
 
 <table>
