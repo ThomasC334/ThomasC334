@@ -26,7 +26,7 @@ Rules, safe permissions, 5 skills and a hook that blocks leaked API keys.<br>
 <a href="https://github.com/ThomasC334/sheets-scraper-template"><img src="https://raw.githubusercontent.com/ThomasC334/sheets-scraper-template/main/docs/banner.png" alt="Sheets Scraper"></a>
 <b><a href="https://github.com/ThomasC334/sheets-scraper-template">📊 Scraper → Sheets</a></b><br>
 Polite scraper that tracks prices and stock, with a what-changed dashboard.<br>
-<sub>Python · Google Sheets · 23 tests</sub>
+<sub>Python · Google Sheets · 25 tests</sub>
 </td>
 </tr>
 </table>
