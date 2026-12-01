@@ -31,6 +31,14 @@ Polite scraper that tracks prices and stock, with a what-changed dashboard.<br>
 <sub>Python · Google Sheets · 28 tests</sub>
 </td>
 </tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://github.com/ThomasC334/app-rescue-demo"><img src="https://raw.githubusercontent.com/ThomasC334/app-rescue-demo/main/docs/cover.png" alt="App Rescue"></a>
+<b><a href="https://github.com/ThomasC334/app-rescue-demo">🩹 App Rescue</a></b><br>
+An AI-built app with 7 real bugs, fixed and tested. <a href="https://thomasc334.github.io/app-rescue-demo/">Try both versions live</a>.<br>
+<sub>JavaScript · testing · 8 tests</sub>
+</td>
+</tr>
 </table>
 
 ### 🛠️ What I build
